@@ -12,6 +12,18 @@ from .scuds_jvp import (
     select_topk_visual_positions,
     teacher_coordinate_log_probs,
 )
+from .layerwise_attention import (
+    action_prediction_positions,
+    action_to_visual_attention,
+    aggregate_visual_attention,
+    direct_interpolation_resize,
+    heatmap_rgb,
+    minmax_normalize,
+    score_grid,
+    save_attention_tensor,
+    top_fraction_mask,
+    visual_token_positions,
+)
 
 __all__ = [
     "Qwen25VLTokenCompactor",
@@ -24,4 +36,14 @@ __all__ = [
     "hutchinson_gate_importance",
     "select_topk_visual_positions",
     "teacher_coordinate_log_probs",
+    "action_prediction_positions",
+    "action_to_visual_attention",
+    "aggregate_visual_attention",
+    "direct_interpolation_resize",
+    "heatmap_rgb",
+    "minmax_normalize",
+    "score_grid",
+    "save_attention_tensor",
+    "top_fraction_mask",
+    "visual_token_positions",
 ]
